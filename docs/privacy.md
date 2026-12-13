@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Fern Privacy Policy
 
-Last updated: October 24, 2026
+Last updated: December 9, 2026
 
 Fern is a desktop songwriting notebook for Windows. This policy explains what Fern keeps on your computer, what it sends to servers, and what it does not do. It is written for the Fern desktop app. It is provided by Steven Caster ("we"). Contact: [stevenuocaster@gmail.com](mailto:stevenuocaster@gmail.com).
 
@@ -44,7 +44,7 @@ Fern uses a hosted Supabase project (database, sign-in, file storage) in the Uni
 
 Plainly: Fern does not encrypt your synced content or uploaded audio before sending it. It is protected in transit by HTTPS and separated per account by the access rules above, but the service operator (Supabase, and the person running this project) is technically able to read it. We do not intend to look at your content. Do not use the sync feature for anything you would not be comfortable storing on a cloud service.
 
-We use Supabase as our service provider; its handling of data is described in its own terms and privacy policy.
+We use Supabase as our service provider; its handling of data is described in its own terms and privacy policy. Every email that Fern's sign-in service (Supabase Auth) sends, such as an invitation to join Fern or another sign-in email, is delivered through Resend, an email delivery service, which receives the recipient's email address and the email's contents; we use Resend only to deliver these emails.
 
 ## Sign-in options
 

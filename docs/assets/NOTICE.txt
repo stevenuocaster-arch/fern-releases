@@ -1,0 +1,58 @@
+Third-party files for this site, served from fernsongs.app (copied here so that no page loads
+anything from another host). The fonts are published with the welcome page; the scripts only with
+the new home page's own later step. Recorded 2026-12-08 (package 80, R-gamma9-184). Each file is
+byte for byte the file named at its source; the sha256 below is of that file.
+
+FONTS (assets/fonts/)
+Copied from the @fontsource packages the Fern app already depends on (package.json; the app
+imports Inter 300 to 600 and Source Serif 4 in src/index.tsx; Inter 700 is a file of the same
+package that the app does not import), latin subset, woff2. These are fixed-size (static) files;
+the original page asked Google for Source Serif 4's size-adjusting (optical size) form.
+
+  Inter, version 5.2.8 of @fontsource/inter (weights 400, 500, 600, 700, normal)
+    source: npm package @fontsource/inter 5.2.8 (https://github.com/fontsource/font-files)
+    licence: SIL Open Font License 1.1 (package.json "license": "OFL-1.1"); the package's own
+             licence text, copied unchanged except line endings, is OFL-Inter.txt
+    sha256:
+      8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc  inter-latin-400-normal.woff2
+      f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f  inter-latin-500-normal.woff2
+      f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a  inter-latin-600-normal.woff2
+      6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491  inter-latin-700-normal.woff2
+    read: 2026-12-08
+
+  Source Serif 4, version 5.2.9 of @fontsource/source-serif-4 (400 normal, 600 normal, 400 italic)
+    source: npm package @fontsource/source-serif-4 5.2.9 (https://github.com/fontsource/font-files)
+    licence: SIL Open Font License 1.1 (package.json "license": "OFL-1.1"); the package's own
+             licence text, copied unchanged except line endings, is OFL-SourceSerif4.txt
+    sha256:
+      02194deb92d3975dd30e11a3824a1f1db32b48c93654e60560cb81ce8e7b5f95  source-serif-4-latin-400-normal.woff2
+      f2b7e1cf1d277b7608231868135648f8ad8e2b58d8e97ca088bee15dc357bee7  source-serif-4-latin-600-normal.woff2
+      882b7c150c29f29d4f8daae6b8dcae8662aac7f28ca34b34615305154136ecfd  source-serif-4-latin-400-italic.woff2
+    read: 2026-12-08
+
+SCRIPTS (assets/js/), used by the home page only; the welcome page loads no script file.
+
+  GSAP 3.12.5, gsap.min.js
+    source: https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js
+    sha256: 28033e449a31ebcc396e5be8b13b63152bf03094288fb5867034321927bce087
+  ScrollTrigger 3.12.5, ScrollTrigger.min.js
+    source: https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js
+    sha256: ad33c2df9ada8a663c2147357828f980d0b7ca731ef33eb3c6e4f327c3b2cda5
+    licence (both): each file's own header: "Subject to the terms at
+             https://gsap.com/standard-license". That page, read 2026-12-08 ("Standard 'No Charge'
+             GSAP License", effective April 30, 2025, last modified May 30, 2025), grants a licence
+             "to use, reproduce, display, and implement GSAP Products solely for Permitted Uses",
+             and Permitted Uses include use "on any website". Its restrictions concern tools that
+             compete with Webflow's visual animation building, reverse engineering for such tools,
+             and removing or altering proprietary notices. The files are kept unchanged, headers
+             included. The page does not name self-hosting or this version.
+    read: 2026-12-08
+
+  Lenis 1.1.14, lenis.min.js
+    source: https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js
+    sha256: 55a065df7880463fdb4f88cc57f498a9711c5a85b3c82c1c6b81888c32a33850
+    licence: MIT (package.json of lenis@1.1.14, "license": "MIT"); its LICENSE file
+             (https://cdn.jsdelivr.net/npm/lenis@1.1.14/LICENSE), copied unchanged except line
+             endings, is LICENSE-lenis.txt. The minified file carries no notice of its own, so the
+             MIT notice travels in LICENSE-lenis.txt beside it.
+    read: 2026-12-08
